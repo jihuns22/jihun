@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+requests
+sqlalchemy
+google-cloud-speech
+google-cloud-texttospeech
